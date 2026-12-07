@@ -1,7 +1,6 @@
 # Event Logger (Balatro mod)
 
-Event Logger records the decisions you make while playing Balatro, so they can be used to research how
-to coach players. It has no on-screen interface and doesn't change the game.
+Event Logger records the decisions you make while playing Balatro.
 
 ## Install
 
