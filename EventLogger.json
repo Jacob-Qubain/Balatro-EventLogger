@@ -1,0 +1,16 @@
+{
+  "id": "eventlogger",
+  "name": "Event Logger",
+  "author": [
+    "Jacob"
+  ],
+  "display_name": "Event Logger",
+  "description": "Records every decision in a Balatro run, with a snapshot of the game state and the scoring result, to a readable .txt and a machine-readable .jsonl per run. No UI.",
+  "prefix": "eventlogger",
+  "main_file": "main.lua",
+  "priority": 0,
+  "badge_colour": "4b9e5f",
+  "badge_text_colour": "e8ffe8",
+  "version": "2.3.0",
+  "dependencies": []
+}
