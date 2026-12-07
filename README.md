@@ -17,15 +17,12 @@ to coach players. It has no on-screen interface and doesn't change the game.
 Play normally. Every run is recorded from start to finish, including runs you quit and continue later.
 Please play unseeded runs; seeded runs are recorded but marked as seeded.
 
-## Send your data
+## Where they are saved
 
 Your runs are saved in one folder:
 
 - macOS: `~/Library/Application Support/Balatro/BalatroRunData`
 - Windows: `%AppData%\Balatro\BalatroRunData`
-
-Zip the whole `BalatroRunData` folder and send the zip back. You can keep playing afterwards; new runs
-are added to the same folder.
 
 ## What is recorded
 
